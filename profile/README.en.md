@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/SkillVector/.github/main/profile/assets/icon.png" alt="SkillVector app icon" width="128" height="128">
+
 # SkillVector · 智向
 
 **Align Your Skill Vector. Navigate Your Career Path.**

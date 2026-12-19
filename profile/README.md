@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/SkillVector/.github/main/profile/assets/icon.png" alt="智向应用图标" width="128" height="128">
+
 # SkillVector · 智向
 
 **校准能力向量，锁定职业方向**
